@@ -7,8 +7,11 @@ import { Link } from '../lib/router';
 import ProjectCard from './ProjectCard';
 import ProjectModal from './ProjectModal';
 
+const MAX_HOME_PROJECTS = 6;
+
 const Projects: React.FC = () => {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const homeProjects = featuredProjects.slice(0, MAX_HOME_PROJECTS);
 
   return (
     <section className="py-20 px-6 md:px-20 max-w-7xl mx-auto">
@@ -27,7 +30,7 @@ const Projects: React.FC = () => {
       </motion.div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {featuredProjects.map((project, index) => (
+        {homeProjects.map((project, index) => (
           <ProjectCard
             key={project.slug}
             project={project}

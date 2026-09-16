@@ -69,7 +69,7 @@ export const projects: Project[] = [
     period: 'Apr 2026',
     featured: true,
     description:
-      'Built and operate an AI automation service for med spas and clinics, combining a web chatbot and a Retell AI voice calling agent that answer FAQs, qualify leads, and book appointments around the clock. n8n workflows push confirmations, reminders, and follow-ups across WhatsApp, Instagram, and SMS via Twilio, while a React/Vite marketing site lets prospects try the voice agent or chat with the assistant live before booking a consultation. Delivered production systems for real clients — Dr. Dahabra, Beverly Hills Wellness Med Spa, and Plantation Med Spa in Florida, and KZA Consult in Beirut — spanning 24/7 patient-engagement chatbots to multi-platform social media automation, with reported results of a 45% lift in booking rate and sub-5-second response times.',
+      'Built and operate an AI automation service for med spas and clinics, combining a web chatbot and a Retell AI voice calling agent that answer FAQs, qualify leads, and book appointments around the clock. n8n workflows push confirmations, reminders, and follow-ups across WhatsApp, Instagram, and SMS via Twilio, while a React/Vite marketing site lets prospects try the voice agent or chat with the assistant live before booking a consultation. Delivered production systems for real clients, including Dr. Dahabra, Beverly Hills Wellness Med Spa, and Plantation Med Spa in Florida, and KZA Consult in Beirut, spanning 24/7 patient-engagement chatbots to multi-platform social media automation, with reported results of a 45% lift in booking rate and sub-5-second response times.',
     tags: [
       'AI Chatbot',
       'Voice Agent',
@@ -84,7 +84,7 @@ export const projects: Project[] = [
     ],
     metrics: '4 Production Clients · +45% Booking Rate',
     demoLink: 'https://dahabai.vercel.app',
-    image: '/projects/medspa-chatbot-solutions.png',
+    image: '/projects/dahabai.png',
   },
   {
     slug: 'haqiqa',
@@ -163,7 +163,6 @@ export const projects: Project[] = [
     title: 'Brain Tumor Detection',
     period: 'May 2025',
     association: 'Bahcesehir University',
-    featured: true,
     description:
       'Worked jointly with a teammate to develop deep learning models for brain tumor detection from MRI scans using a dataset of 253 images. Applied transfer learning with pretrained architectures: VGG16, VGG19, InceptionV3, ResNet50, EfficientNetB0, and MobileNetV2. Preprocessed and augmented the data, trained and validated models, and evaluated performance with classification metrics. The InceptionV3 model achieved the best results with 94% test accuracy and an F1-score of 0.94. Combined open-source code with custom improvements for a reproducible, educational implementation, documented in a detailed report resembling a research paper.',
     tags: ['Deep Learning', 'Transfer Learning', 'InceptionV3', 'Medical Imaging', 'Keras'],
