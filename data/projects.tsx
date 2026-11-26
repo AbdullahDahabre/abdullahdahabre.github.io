@@ -11,6 +11,37 @@ import { Project, ProjectCategory } from '../types';
  */
 export const projects: Project[] = [
   {
+    slug: 'abjad-ai',
+    category: 'production',
+    title: 'Abjad AI: Arabic-First AI Presentation Platform',
+    period: 'Oct 2026 – Present',
+    featured: true,
+    description:
+      'Built and operate Abjad Presentations, an Arabic-first AI presentation SaaS that turns a prompt, files, or links into an editable outline and then a right-to-left deck written natively in Arabic (or English) with AI pictures, edited on the slide or through a chat assistant and exported as a native, editable PowerPoint file with embedded Arabic fonts, native charts, and RTL tables, or as PDF, Word, and Google Slides. The system comprises a Next.js 16 app, a pg-boss worker on PostgreSQL/Drizzle, a shared slide engine with 30 layouts and 84 themes, and a custom PPTX exporter calibrated against real PowerPoint renders. It integrates OpenAI structured outputs for outlines, slide writing, chat edits, and Arabic proofreading, and gpt-image-2 for pictures, alongside real-time collaboration, team workspaces, brand kits, Google and SAML/OIDC single sign-on via Better Auth, Stripe credit billing, and a REST API with an MCP server. Production hardening covers a self-hosted origin reachable only through Cloudflare, CI/CD with sharded test suites and automatic rollback, a role-based admin dashboard behind Cloudflare Access with analytics, monitoring, and alerts, and an Astro company site at abjadai.com with a blog managed from that dashboard.',
+    tags: [
+      'Next.js 16',
+      'TypeScript',
+      'PostgreSQL',
+      'Drizzle',
+      'pg-boss',
+      'OpenAI',
+      'gpt-image-2',
+      'Arabic RTL',
+      'PPTX Export',
+      'Better Auth',
+      'SSO',
+      'Stripe',
+      'MCP',
+      'Cloudflare',
+      'GitHub Actions',
+      'Astro',
+    ],
+    metrics: 'Live in Production · 84 Themes · Native RTL PowerPoint',
+    demoLink: 'https://presentations.abjadai.com',
+    extraLinks: [{ label: 'abjadai.com', href: 'https://abjadai.com', icon: 'link' }],
+    image: '/projects/abjad.webp',
+  },
+  {
     slug: 'lavabella',
     category: 'production',
     title: 'LavaBella: AI Skincare Companion (iOS)',
